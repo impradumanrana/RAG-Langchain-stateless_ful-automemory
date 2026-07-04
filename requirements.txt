@@ -1,0 +1,10 @@
+langchain
+langchain-openai
+langchain-classic 
+langchain-ollama 
+langchain-chroma 
+langchain-text-splitters 
+langchain-community 
+
+
+
